@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "37e9c6a5abcd20f612312c25981e3b98",
+    "content-hash": "c5d3cae66f021b9440d749be2fff8e15",
     "packages": [
         {
             "name": "adhocore/json-comment",
@@ -178,16 +178,16 @@
         },
         {
             "name": "pocketmine/bedrock-block-upgrade-schema",
-            "version": "5.3.0",
+            "version": "5.5.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/opencollab-incubator/BedrockBlockUpgradeSchema.git",
-                "reference": "4e874a162c4d41a9db7df72980e97849d6942d5d"
+                "reference": "0686edd229b93e9318579ce819d031eb8319a33b"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/opencollab-incubator/BedrockBlockUpgradeSchema/zipball/4e874a162c4d41a9db7df72980e97849d6942d5d",
-                "reference": "4e874a162c4d41a9db7df72980e97849d6942d5d",
+                "url": "https://api.github.com/repos/opencollab-incubator/BedrockBlockUpgradeSchema/zipball/0686edd229b93e9318579ce819d031eb8319a33b",
+                "reference": "0686edd229b93e9318579ce819d031eb8319a33b",
                 "shasum": ""
             },
             "type": "library",
@@ -198,10 +198,10 @@
             "description": "Schemas describing how to upgrade saved block data in older Minecraft: Bedrock Edition world saves",
             "support": {
                 "issues": "https://github.com/opencollab-incubator/BedrockBlockUpgradeSchema/issues",
-                "source": "https://github.com/opencollab-incubator/BedrockBlockUpgradeSchema/tree/5.3.0"
+                "source": "https://github.com/opencollab-incubator/BedrockBlockUpgradeSchema/tree/5.5.0"
             },
             "abandoned": true,
-            "time": "2026-09-18T11:39:17+00:00"
+            "time": "2026-12-11T04:29:02+00:00"
         },
         {
             "name": "pocketmine/bedrock-data",
